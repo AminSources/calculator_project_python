@@ -2,6 +2,8 @@
 
 A simple desktop calculator built with **Python** and **Tkinter**. It provides a small graphical interface for entering and evaluating arithmetic expressions.
 
+<img width="228" height="339" alt="Screenshot 2026-12-21 012915" src="https://github.com/user-attachments/assets/5c1b7b48-3992-44ac-90d4-85f91b733ec7" />
+
 ## Features
 
 - Graphical user interface built with Tkinter.
